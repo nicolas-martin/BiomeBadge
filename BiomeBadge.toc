@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: BiomeBadge
+## Notes: Shows which biomes (area types) your zone counts as, and your target's creature type, for WoW: Forever biome and slayer items.
+## Author: Nicolas Martin
+## Version: 0.3.0
+## AddonCompartmentFunc: BiomeBadge_OnCompartmentClick
+## IconTexture: Interface\Icons\INV_Misc_Map_01
+## SavedVariables: BiomeBadgeDB
+
+Data.lua
+BiomeBadge.lua
